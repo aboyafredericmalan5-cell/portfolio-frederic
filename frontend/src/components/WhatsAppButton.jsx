@@ -1,4 +1,4 @@
-const WHATSAPP_NUMBER = '225759268945';
+const WHATSAPP_NUMBER = '2250759268945';
 
 export function getWhatsAppMessage(hour = new Date().getHours()) {
   if (hour >= 5 && hour < 12) {
