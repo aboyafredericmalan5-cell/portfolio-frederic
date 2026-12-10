@@ -30,7 +30,8 @@ export default function Home({ theme, onToggleTheme }) {
         if (mounted) {
           setData({ profile: fallbackProfile, skills: fallbackSkills, projects: fallbackProjects,
             services: fallbackServices, education: fallbackEducation });
-          setOffline(true);
+          const staticHost = window.location.hostname.endsWith('github.io');
+          setOffline(!staticHost);
         }
       } finally {
         if (mounted) setLoading(false);

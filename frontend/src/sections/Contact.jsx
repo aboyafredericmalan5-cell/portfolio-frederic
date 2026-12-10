@@ -20,6 +20,15 @@ export default function Contact({ profile }) {
 
   async function onSubmit(event) {
     event.preventDefault();
+    const isStaticHost = window.location.hostname.endsWith('github.io');
+    if (isStaticHost) {
+      const recipient = profile?.email || 'aboyafredericmalan5@gmail.com';
+      const subject = form.subject || 'Demande depuis le portfolio';
+      const body = `Nom : ${form.name}\nEmail : ${form.email}\n\n${form.body}`;
+      window.location.href = `mailto:${recipient}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      setStatus({ type: 'success', text: 'Votre application de messagerie va s’ouvrir pour envoyer le message.' });
+      return;
+    }
     setSending(true);
     setStatus(null);
     try {
