@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+backend/.env
+*.log
+.DS_Store
+.vscode/
+.idea/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+# Local data and user uploads
+backend/instance/
+backend/uploads/
+backend/*.db
+frontend/test-results/
+frontend/playwright-report/
+# Backups contain private contact messages
+backups/
+*.sql.gz
+*.tar.gz

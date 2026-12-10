@@ -1,0 +1,40 @@
+{
+  "profile": {
+    "full_name": "MALAN ABOYA FRÉDÉRIC",
+    "title": "",
+    "bio": "Je suis Malan Aboya Frédéric, un développeur web passionné spécialisé dans la création de sites modernes, performants et optimisés SEO. Je crée des solutions digitales innovantes qui allient performance, design et fonctionnalité grâce aux technologies modernes et à l'intelligence artificielle.\n\nMon objectif est de transformer chaque idée en une expérience numérique unique et mémorable, en utilisant les dernières technologies du web et de l'IA pour repousser les limites du possible.",
+    "photo_url": "/images/shants1.jpeg",
+    "email": "aboyafredericmalan5@gmail.com",
+    "phone": "0768083321",
+    "location": "",
+    "website": "",
+    "github_url": "",
+    "linkedin_url": "",
+    "twitter_url": "",
+    "availability": ""
+  },
+  "skills": [
+    { "name": "React", "category": "Frontend", "level": 90, "sort_order": 1 },
+    { "name": "JavaScript", "category": "Frontend", "level": 88, "sort_order": 2 },
+    { "name": "HTML5", "category": "Frontend", "level": 95, "sort_order": 3 },
+    { "name": "CSS3", "category": "Frontend", "level": 92, "sort_order": 4 },
+    { "name": "Python", "category": "Backend", "level": 90, "sort_order": 5 },
+    { "name": "Flask", "category": "Backend", "level": 88, "sort_order": 6 },
+    { "name": "PHP", "category": "Backend", "level": 75, "sort_order": 7 },
+    { "name": "MySQL", "category": "Database", "level": 85, "sort_order": 8 },
+    { "name": "REST API", "category": "Backend", "level": 86, "sort_order": 9 },
+    { "name": "Git", "category": "Tools", "level": 82, "sort_order": 10 }
+  ],
+  "services": [
+    { "title": "Développement Web", "description": "Sites vitrines, applications React et API Flask sur mesure.", "icon": "code", "sort_order": 1 },
+    { "title": "Conception d'Applications", "description": "Architecture front/back, authentification, CRUD et déploiement.", "icon": "layers", "sort_order": 2 },
+    { "title": "Gestion de Bases de Données", "description": "Modélisation MySQL, optimisation SQL et migrations.", "icon": "database", "sort_order": 3 }
+  ],
+  "projects": [],
+  "education": [],
+  "legal": {
+    "host_name": "",
+    "host_address": "",
+    "host_website": ""
+  }
+}

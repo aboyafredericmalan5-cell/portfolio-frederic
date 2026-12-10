@@ -1,0 +1,36 @@
+/* Palette éditoriale, pensée pour rester lisible dans les deux thèmes. */
+:root {
+  color-scheme: light;
+  --bg: #f6f3ec;
+  --bg-soft: #eeeae1;
+  --surface: #fcfaf5;
+  --text: #252820;
+  --text-soft: #6f7169;
+  --border: #ded9ce;
+  --accent: #bd5637;
+  --accent-2: #8d3f2a;
+  --accent-soft: #f1e2d9;
+  --success: #28775b;
+  --danger: #b9413d;
+  --shadow: 0 20px 55px rgba(43, 38, 28, 0.09);
+  --radius: 18px;
+  --font: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+  --nav-h: 78px;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #171a16;
+  --bg-soft: #1d211c;
+  --surface: #222720;
+  --text: #f0eee7;
+  --text-soft: #b4b5aa;
+  --border: #373c33;
+  --accent: #e18a67;
+  --accent-2: #f0a27d;
+  --accent-soft: #392b24;
+  --success: #72c29d;
+  --danger: #f08078;
+  --shadow: 0 20px 55px rgba(0, 0, 0, 0.25);
+}
